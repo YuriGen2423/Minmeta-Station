@@ -4,5 +4,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 #!/usr/bin/env bash
-dotnet run --project Content.Goobstation.Server
-read -p "Press enter to continue"
+cp server_config.toml bin/Content.Server/server_config.toml
+dotnet run --project Content.Goobstation.Server -c Release
+#read -p "Press enter to continue"

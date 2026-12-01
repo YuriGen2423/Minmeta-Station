@@ -95,7 +95,7 @@
   name: guide-entry-rules-c7
   ruleEntry: true
   priority: 8
-  text: "/ServerInfo/Guidebook/ServerRules/CoreRules/RuleC7EnglishOnly.xml"
+  text: "/ServerInfo/Guidebook/ServerRules/CoreRules/RuleC7Language.xml"
 
 - type: guideEntry
   id: RuleC8

@@ -1,0 +1,45 @@
+
+[net]
+max_connections = 256
+port = 1212
+bindto = "::,0.0.0.0"
+tickrate = 100
+
+[status]
+enabled = true
+bind = "*:1212"
+
+[game]
+hostname = "Minmeta Station"
+desc = "Omagah"
+players.lowpop_threshold = 10
+defaultpreset = "TheWatcher
+fallbackpreset = "TheGuide,TheWatcher"
+disabled_presets = "CosmicCult,SecretCosmicCult,Shadowling,Wizard,Changeling,Traitorling,NukeTraitor,NukeLing,RevTraitor,RevLing,Honkops,SecretPlusAdmeme,SurvivalPlusMid,Xenomorphs,OopsAllThieves,SecretPlusLowpop,KesslerSyndrome,AllAtOnce,AllerAtOnce,Extended,Greenshift,Dynamic,Traitor,Deathmatch,Nukeops,Revolutionary,Xenoborgs,Zombie,Zombieteors"
+
+[log]
+enabled = true
+path = "logs"
+format = "log_%(date)s-%(time)s.txt"
+level = 3
+
+[hub]
+tags = "rp:none, rp:low, rp:med, region:sa"
+
+[console]
+loginlocal = false
+
+[admin]
+deadmin_on_join = true
+
+[voice]
+enabled = true
+
+[atmos]
+space_wind = true
+
+[ic]
+flavor_text = true
+
+[vote]
+timerpreset = 30
